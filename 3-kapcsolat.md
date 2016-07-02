@@ -11,3 +11,4 @@
 * lelkiség és kultúra: [Párbeszéd Háza](http://parbeszedhaza.hu)
 * zarándoklat Molnár Andrásra link
 * közösségi túrák Mikire és/vagy 7kalandra link
+* lásd Dani excel-tábláját is
