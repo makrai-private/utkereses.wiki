@@ -36,9 +36,7 @@ A találkozók menete:
 
 # sport
 
-# korábbi programjaink
-
-## Szemlélődő ima-csoport (nyitott)
+# Szemlélődő ima-csoport (nyitott)
 
 _Aki az Isten látására akar eljutni, annak először meg kell tanulni azt magatartást, amellyel az Isten jelenlétét érzékelni lehet! A szemlélőd magatartás az egy éber figyelem. A szemlélődő egy antenna. Felveszi azt, ami feléje sugárzik. Az Isten jelenléte sugárzik az ember felé_ (Jálics Ferenc  SJ)
 
@@ -49,7 +47,7 @@ Az alkalmak felépítése:
 18.15-19.15. szemlélődés (2x 25 perc )
 19.15-19.30 megosztás, zárás
 
-## (30 hetes Szent Ignác-i lelkigyakorlat, 2013. október 1. - 2014. június)
+# harminchetes Szent Ignác-i lelkigyakorlat
 
 Szeretnél Istennel mélyebb kapcsolatba kerülni?
 Vágysz-e mélyebben felfedezni Őt mindennapi életed körülményeiben?
@@ -70,7 +68,22 @@ A negyedik szakaszban a Feltámadottal való találkozás kelt életre bennünk 
 Keretek, melyek az úton tartanak:
 napi min. 1 óra Istennek adott idő, melyben az ima előkészülete, imaidő, és az imára való visszatekintés is benne van a kísérővel való 2 hetenkénti találkozás, ahol az imatapasztalatodról beszélgettek csoportos találkozás 2 hetenként, melyben rövid közösségi megosztás, és a lelkigyakorlat következő részének előkészítése fog történni.
 
-## biblioterápiás műhely
+# Lelkiségi műhely
+
+„A szabadság útja minket, keresztényeket is a hatalmunkban álló és tőlünk független külső dolgok megkülönböztetésén át vezet… Rajtunk áll, hogy az eseményeknek lehet-e hatalma rajtunk vagy sem…” (Anselm Grün)
+
+Hol a helyem a világban? Mitől élem át az értékességemet? 
+Hogyan dönthetek a hétköznapokban jobban a szeretet mellett? 
+Mi befolyásol a döntéseimben? Hogyan bánjak az érzéseimmel? 
+Hogyan engesztelődjek ki? Mire figyeljek, ha Krisztus békéjére vágyom? 
+Hogyan hív nap mint nap Isten?
+
+Közösségi összejövetelekre hívjuk mindazokat, akik a benső szabadságot keresve a Szent Ignác-i lelkiség eszközeiből merítve szeretnének intenzívebb lelki utat járni.
+Otthoni feladatokat, fakultatív vezetett imákat és lelki vezetést kínálunk a csoport tagjainak az összejöveteleken kívül.
+
+Időpont: kéthetente
+
+# biblioterápiás műhely
 
 „Mert most tükör által homályosan látunk, akkor pedig színről színre; most töredékes az ismeretem, akkor pedig úgy fogok ismerni, ahogyan engem is megismert az Isten.”
  (1Kor 13,12)
@@ -83,7 +96,7 @@ Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember sz�
 HIT - VALLÁS - ISTENÉLMÉNY; SZEMÉLYES ISTENKAPCSOLAT ÉS KÖZÖSSÉGI VALLÁSOSSÁG; TRADÍCIÓ ÉS ÚJÍTÁS; BŰN - BŰNHŐDÉS - MEGBOCSÁJTÁS; ÉLET - HALÁL - SZERELEM; KÖZÖSSÉGI FELELŐSSÉG ÉS EGYÉNI BOLDOGSÁG 
 kérdéseit benső élménnyé alakító utazásunkban Selma Lagerlöf Jeruzsálem című regénye a kiindulópontunk.
 
-## Mindennapok LelkiGYakorlata
+# Mindennapok LelkiGYakorlata
                    
 A „jobb élet” felé vezető úton, napi kapcsolatra hívunk Istennel, önmagaddal és a körülötted élőkkel. 
 A 30 hetes szentignáci lelkigyakorlat lehetőséget kínál arra, hogy 
@@ -111,7 +124,7 @@ Belső útkeresésre hívjuk azokat a nőket,
         
 életszakaszok kihívásai -- szerepek és hozadékuk -- érzésekkel való bánásmód -- csendben való formálódás -- igazi én -- Isten-központú jelenlét
 
-## Gyászcsoport
+# Gyászcsoport
 
 Valakit elgyászolni, aki fontos volt számodra. Átélni és megosztani a gyászt. Beszélni a fájdalomról, az ürességről, a feloldatlan konfliktusokról, amit nehéz neki megbocsátani, a hiányokról, amiket tőle kellett volna megkapni, az örömről, az emlékekről, amik összekapcsolnak. Sorstársi közösségre találni, közös nyelvet beszélni. Az Élet részeként tekinteni a Halálra. Erre hívunk, ha ez megszólít Téged, és alkalmasak a keretek számodra!
 
