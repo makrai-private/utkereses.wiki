@@ -149,3 +149,34 @@ A harmadik az elfogadás. Azáltal, hogy mások tisztelettel és szeretettel kö
 Egy hiteles és személyes istenkapcsolattal élő ember figyelmét és nyitottságát kaptam a lelki kísérőmben. Számomra fontos, hogy érezzem, bármit mondok, a másik fél nem ítél el, és jó volt megtapasztalni ezt a biztonságot. Sokszor érezhettem a kísérőm tekintetén keresztül, hogy a velem történő dolgok különlegesek, ez nagyon lelkesítő és lendületet adó érzés. A személyes élményeimen és tapasztalataimon keresztül való keresés, sok sírással és sok jól irányzott kérdésre adott válasszal megnyugtatott, beindított, aktivizált és szabaddá tett.
 
 A lelki kísérő számomra, olyan, mint egy vendég, akit behívok egy teára és közben együtt nézünk ki a párás ablaküvegen keresztül egy útra, amin nap mint nap járok. Olykor csak figyel, aztán a kezembe ad eszközöket, ha túl nagy a köd, hogy jobban lássak vagy rámutat egy-két fára, autóra, szétdobált cuccokra. Én pedig csak rajzolok a párás üvegre, majd letörlöm és újat rajzolok… és minden rajznál és törlésnél valami új látszik a pára mögött.
+
+# Lelkigondozó szolgálat
+
+Egyéni, párkapcsolati és családi lelkigondozás
+
+Lelkigondozói segítséget kérhetsz életed nehéz helyzeteiben:
+
+- Veszteségek, gyász
+- Családi és párkapcsolati nehézségek
+- Konfliktus
+- Kommunikációs nehézség
+- Krízis
+- Betegség
+- Gyereknevelés
+
+Ha úgy érzed, hogy szívesen találnál egy útitársat életed mostani szakaszára, akivel meg tudod osztani keresésedet, kétségeidet, kudarcaidat, örömeidet, sikereidet és vágyaidat akkor jó helyen jársz! A Szolgálat képzett munkatársaiként arra vállalkozunk, hogy a saját hitünk forrásaiból merítve kísérjünk egy darabon és segítsünk abban, hogy megtaláld belső erőidet és válaszaidat, hogy rálelj az Életre magadban.
+
+Fordulhatsz hozzánk egyedül, vagy a pároddal, házastársaddal együtt. Hittel, vallással kapcsolatos meggyőződésedet és felekezeti hovatartozásodat tiszteletben tartjuk!
+
+A lelkigondozói kapcsolat formája a segítő beszélgetés, ami alkalmanként 45, vagy 60 perc attól függően, hogy egyedül, vagy a pároddal együtt érkezel. A Szolgálat működése jelenleg térítéses, amelynek mértéke igazodik anyagi lehetőségeidhez.
+
+- Bayer Mari
+- Guba Imre
+- Guba Judi
+
+Ha szeretnél több információt kapni, keress bennünket az alábbi elérhetőségeken:
+
+Guba Judit
+Útitárs Lelkigondozói Szolgálat koordinátora
++36-20-3369-349
+gubajudi@gmail.com
