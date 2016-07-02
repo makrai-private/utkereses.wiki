@@ -15,8 +15,12 @@ Hozhattok ennivalót, és akkor a misét követően szerény vacsorát tartunk.
 
 # vezetett Szent Ignác-i  ima (nyitott, hetente)
 
+## egyik változat
+
 Csendes benső imára hívjuk azokat a lélekben fiatalokat, akik szent Ignác imamódjait követve keresik a bennük imádkozó Lélek hangját.  Az imaóra menete: bejelentkező kör, csendes vezetett ima, megosztás. Akár egy találkozás is fontos lehet Istennek is! 
 `vagy másik szöveg` 
+
+## music változat
 
 Minden érdeklődőt és régi ismerőst szeretettel hívunk erre az imára, ahol Isten tekintete elé állva, az Ő szavait ízlelve keressük saját életünk útját, hogy erre támaszkodva tudjuk élni mindennapi életünk kapcsolatait, tevékenységeit...
 
@@ -24,6 +28,10 @@ A találkozók menete:
 - rövid bevezető gondolat
 - csendes vezetett imádság (Szent Ignác-i imamódok)
 - egyéni reflexió, rövid megosztás 
+
+## harmadik változat (Úton a benső ima felé (imaiskola))
+
+A találkozókon lépésről-lépésre fogunk elmélyülni a Biblia-alapú imádságban. Ez, a hagyományos szóhasználat szerint: lectio-meditatio-contemplatio, azaz: olvasás-megérintettség-elidőzés-beszélgetés.
 
 # osztópontok
 
