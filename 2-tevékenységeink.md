@@ -82,7 +82,9 @@ Belső útkeresésre hívjuk azokat a nőket,
         
 életszakaszok kihívásai -- szerepek és hozadékuk -- érzésekkel való bánásmód -- csendben való formálódás -- igazi én -- Isten-központú jelenlét
 
+## Gyászcsoport
 
+Valakit elgyászolni, aki fontos volt számodra. Átélni és megosztani a gyászt. Beszélni a fájdalomról, az ürességről, a feloldatlan konfliktusokról, amit nehéz neki megbocsátani, a hiányokról, amiket tőle kellett volna megkapni, az örömről, az emlékekről, amik összekapcsolnak. Sorstársi közösségre találni, közös nyelvet beszélni. Az Élet részeként tekinteni a Halálra. Erre hívunk, ha ez megszólít Téged, és alkalmasak a keretek számodra!
 
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
