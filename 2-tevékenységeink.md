@@ -41,6 +41,19 @@ Az alkalmak felépítése:
 18.15-19.15. szemlélődés (2x 25 perc )
 19.15-19.30 megosztás, zárás
 
+## biblioterápiás műhely
+
+„Mert most tükör által homályosan látunk, akkor pedig színről színre; most töredékes az ismeretem, akkor pedig úgy fogok ismerni, ahogyan engem is megismert az Isten.”
+ (1Kor 13,12)
+
+„...önmagunk megismerése a legnagyobb utazás, a legfélelmetesebb felfedezés, a legtanulságosabb találkozás.”
+ (Márai Sándor) 
+
+Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember számára, aki útkeresésében nyitott irodalmi alkotások befogadására, önmagába tekintésre, belső élményeinek megosztására, mások belső élményeinek befogadására.
+
+HIT - VALLÁS - ISTENÉLMÉNY; SZEMÉLYES ISTENKAPCSOLAT ÉS KÖZÖSSÉGI VALLÁSOSSÁG; TRADÍCIÓ ÉS ÚJÍTÁS; BŰN - BŰNHŐDÉS - MEGBOCSÁJTÁS; ÉLET - HALÁL - SZERELEM; KÖZÖSSÉGI FELELŐSSÉG ÉS EGYÉNI BOLDOGSÁG 
+kérdéseit benső élménnyé alakító utazásunkban Selma Lagerlöf Jeruzsálem című regénye a kiindulópontunk.
+
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
 - havi hírlevél: koordináták
