@@ -8,11 +8,14 @@ A Lelkigondozó Szolgálatban munkatársaink nagyon kedvezményes áron vállalj
 
 # nyitott lelki napok
 
-
-
 # mise (nyitott, havonta)
 
+Szeretettel hívunk havonta egy közös vasárnapi szentmisére, ahol egymással és régi ismerősökkel is találkozhattok. Vagy egészen újonnan is belecsöppenhettek!
+Hozhattok ennivalót, és akkor a misét követően szerény vacsorát tartunk.
+
 # vezetett ima (nyitott, hetente)
+
+Csendes benső imára hívjuk azokat a lélekben fiatalokat, akik szent Ignác imamódjait követve keresik a bennük imádkozó Lélek hangját.  Az imaóra menete: bejelentkező kör, csendes vezetett ima, megosztás. Akár egy találkozás is fontos lehet Istennek is! 
 
 # osztópontok
 
@@ -24,6 +27,8 @@ A Lelkigondozó Szolgálatban munkatársaink nagyon kedvezményes áron vállalj
 - uto(n)gondozottak
 
 # sport
+
+# korábbi programjaink
 
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
