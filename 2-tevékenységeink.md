@@ -54,6 +54,17 @@ Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember sz�
 HIT - VALLÁS - ISTENÉLMÉNY; SZEMÉLYES ISTENKAPCSOLAT ÉS KÖZÖSSÉGI VALLÁSOSSÁG; TRADÍCIÓ ÉS ÚJÍTÁS; BŰN - BŰNHŐDÉS - MEGBOCSÁJTÁS; ÉLET - HALÁL - SZERELEM; KÖZÖSSÉGI FELELŐSSÉG ÉS EGYÉNI BOLDOGSÁG 
 kérdéseit benső élménnyé alakító utazásunkban Selma Lagerlöf Jeruzsálem című regénye a kiindulópontunk.
 
+## Mindennapok LelkiGYakorlata
+                   
+A „jobb élet” felé vezető úton, napi kapcsolatra hívunk Istennel, önmagaddal és a körülötted élőkkel. 
+A 30 hetes szentignáci lelkigyakorlat lehetőséget kínál arra, hogy 
+szabaddá válj a rendezetlen ragaszkodások terhétől,
+felfedezd a helyedet a teremtett világban,
+felismerd Isten hívó hangját, a hétköznapjaid sodrában,
+meghozd azt a döntést, ami mélyebb, meghittebb kapcsolatokra hív Istennel , önmagaddal, embertársaiddal,
+rátalálj arra az örömre, szeretetre, szabadságra, kreativitásra, ami az Istennel való közösségből fakad,
+...és leginkább arra, amit az Isten személyesen Neked akar megmutatni ezen a lelkigyakorlaton keresztül.
+
 ## szülőknek, házasoknak és egyedülállóaknak  
 
 A kihívásokra válaszolni, a küzdelmeimben megerősödni a szeretnék.  
