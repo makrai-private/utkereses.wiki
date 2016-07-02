@@ -3,6 +3,24 @@
 * Bayer Róbertné Mari utkereseshaza@gmail.com
 * https://www.facebook.com/Útkeresés-Háza-493777643971848/?fref=nf
 
+# galéria 
+
+itt kerverednének médiamegjelenések, a programokon készült videók, képek
+
+## Hang- és videó
+- Videó és rádióriport az Útkeresésről
+- Osztó-Pontok videók
+- Színek hangok mozdulatok videó
+- JTA készült videó
+- AÚN kerekasztal
+- 10 éves az Útkeresés
+- Mária Rádió
+- Szent István Rádió
+- Fiataolok tanúságtétele
+## Cikkek
+- Barátaink
+- Magyar Kurír 
+
 # ajánljuk
 
 * lelkigyakorlatos házak
