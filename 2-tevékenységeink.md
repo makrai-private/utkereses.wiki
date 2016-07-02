@@ -54,6 +54,11 @@ Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember sz�
 HIT - VALLÁS - ISTENÉLMÉNY; SZEMÉLYES ISTENKAPCSOLAT ÉS KÖZÖSSÉGI VALLÁSOSSÁG; TRADÍCIÓ ÉS ÚJÍTÁS; BŰN - BŰNHŐDÉS - MEGBOCSÁJTÁS; ÉLET - HALÁL - SZERELEM; KÖZÖSSÉGI FELELŐSSÉG ÉS EGYÉNI BOLDOGSÁG 
 kérdéseit benső élménnyé alakító utazásunkban Selma Lagerlöf Jeruzsálem című regénye a kiindulópontunk.
 
+## szülőknek, házasoknak és egyedülállóaknak  
+
+A kihívásokra válaszolni, a küzdelmeimben megerősödni a szeretnék.  
+
+
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
 - havi hírlevél: koordináták
