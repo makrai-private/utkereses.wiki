@@ -2,6 +2,9 @@
 
 * Bayer Róbertné Mari utkereseshaza@gmail.com
 * https://www.facebook.com/Útkeresés-Háza-493777643971848/?fref=nf
+* hírlevelek és levlisták
+  * hírlevél a lelkiségi programjainkról: feliratkozás az utkereseshaza@googlegroups.com listára
+  * nyitott levelezőlista: feliratkozás az utkeresztezodes@googlegroups.com listára
 
 # galéria 
 
