@@ -13,9 +13,17 @@ A Lelkigondozó Szolgálatban munkatársaink nagyon kedvezményes áron vállalj
 Szeretettel hívunk havonta egy közös vasárnapi szentmisére, ahol egymással és régi ismerősökkel is találkozhattok. Vagy egészen újonnan is belecsöppenhettek!
 Hozhattok ennivalót, és akkor a misét követően szerény vacsorát tartunk.
 
-# vezetett ima (nyitott, hetente)
+# vezetett Szent Ignác-i  ima (nyitott, hetente)
 
 Csendes benső imára hívjuk azokat a lélekben fiatalokat, akik szent Ignác imamódjait követve keresik a bennük imádkozó Lélek hangját.  Az imaóra menete: bejelentkező kör, csendes vezetett ima, megosztás. Akár egy találkozás is fontos lehet Istennek is! 
+`vagy másik szöveg` 
+
+Minden érdeklődőt és régi ismerőst szeretettel hívunk erre az imára, ahol Isten tekintete elé állva, az Ő szavait ízlelve keressük saját életünk útját, hogy erre támaszkodva tudjuk élni mindennapi életünk kapcsolatait, tevékenységeit...
+
+A találkozók menete:
+- rövid bevezető gondolat
+- csendes vezetett imádság (Szent Ignác-i imamódok)
+- egyéni reflexió, rövid megosztás 
 
 # osztópontok
 
