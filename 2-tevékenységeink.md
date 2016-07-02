@@ -85,6 +85,8 @@ Időpont: kéthetente
 
 # biblioterápiás műhely
 
+## frissebb változat
+
 „Mert most tükör által homályosan látunk, akkor pedig színről színre; most töredékes az ismeretem, akkor pedig úgy fogok ismerni, ahogyan engem is megismert az Isten.”
  (1Kor 13,12)
 
@@ -96,6 +98,19 @@ Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember sz�
 HIT - VALLÁS - ISTENÉLMÉNY; SZEMÉLYES ISTENKAPCSOLAT ÉS KÖZÖSSÉGI VALLÁSOSSÁG; TRADÍCIÓ ÉS ÚJÍTÁS; BŰN - BŰNHŐDÉS - MEGBOCSÁJTÁS; ÉLET - HALÁL - SZERELEM; KÖZÖSSÉGI FELELŐSSÉG ÉS EGYÉNI BOLDOGSÁG 
 kérdéseit benső élménnyé alakító utazásunkban Selma Lagerlöf Jeruzsálem című regénye a kiindulópontunk.
 
+## 2013-as változat
+
+Minden Istent kereső, mélyebb önismeretre és közösségre vágyó ember számára, aki útkeresésében nyitott az irodalmi alkotások befogadására, az önmagába tekintésre, belső élményeinek megosztására, mások belső élményeinek befogadására és a bibliai szemlélődésre.
+ 
+TÖKÉLETESSÉG – PERFEKCIONIZMUS, ÖNÁTADÁS – ÖNFELÁLDOZÁS, GAZDAGSÁG – SZEGÉNYSÉG, SZÉPSÉG – VÍGSÁG - BÖLCSESSÉG – ERŐ – SZERELEM - JÓSÁG – HIT – TELJESSÉG
+
+Mit jelent számomra? Mit jelent mások számára? Mit jelent az Isten szemében?
+
+Az összejövetel menete:    
+1. elcsendesedés, ráhangolódás
+2. a szöveg befogadása, a szöveg kapcsán felmerülő belső élményeink, érzéseink megosztása, a szöveg realizálása - saját életünkre vonatkoztatása: beszélgetés, biblioterápiás és kreatív technikák segítségével 
+3. összegzés-elmélyítés: bibliai szemlélődés
+
 # Mindennapok LelkiGYakorlata
                    
 A „jobb élet” felé vezető úton, napi kapcsolatra hívunk Istennel, önmagaddal és a körülötted élőkkel. 
@@ -106,6 +121,8 @@ felismerd Isten hívó hangját, a hétköznapjaid sodrában,
 meghozd azt a döntést, ami mélyebb, meghittebb kapcsolatokra hív Istennel , önmagaddal, embertársaiddal,
 rátalálj arra az örömre, szeretetre, szabadságra, kreativitásra, ami az Istennel való közösségből fakad,
 ...és leginkább arra, amit az Isten személyesen Neked akar megmutatni ezen a lelkigyakorlaton keresztül.
+
+# tematikus csoportok
 
 ## szülőknek, házasoknak és egyedülállóaknak  
 
@@ -124,7 +141,7 @@ Belső útkeresésre hívjuk azokat a nőket,
         
 életszakaszok kihívásai -- szerepek és hozadékuk -- érzésekkel való bánásmód -- csendben való formálódás -- igazi én -- Isten-központú jelenlét
 
-# Gyászcsoport
+## Gyászcsoport
 
 Valakit elgyászolni, aki fontos volt számodra. Átélni és megosztani a gyászt. Beszélni a fájdalomról, az ürességről, a feloldatlan konfliktusokról, amit nehéz neki megbocsátani, a hiányokról, amiket tőle kellett volna megkapni, az örömről, az emlékekről, amik összekapcsolnak. Sorstársi közösségre találni, közös nyelvet beszélni. Az Élet részeként tekinteni a Halálra. Erre hívunk, ha ez megszólít Téged, és alkalmasak a keretek számodra!
 
