@@ -49,6 +49,27 @@ Az alkalmak felépítése:
 18.15-19.15. szemlélődés (2x 25 perc )
 19.15-19.30 megosztás, zárás
 
+## (30 hetes Szent Ignác-i lelkigyakorlat, 2013. október 1. - 2014. június)
+
+Szeretnél Istennel mélyebb kapcsolatba kerülni?
+Vágysz-e mélyebben felfedezni Őt mindennapi életed körülményeiben?
+Szeretnéd-e döntésed az Ő akarata szerint meghozni?
+Kész vagy-e naponta átengedni magad az Ő vonzásának, alakításának, éltető leheletének, és ebben a tapasztalatban egy kísérő segítségét elfogadni?
+Ha igen, akkor hívunk erre az egy éves kalandra Jézus lépteit követve, 
+ahol a szent ignáci 30 napos lelkigyakorlatot végezzük 30 hét alatt, 
+mindennapi életünk körülményeiben maradva.
+
+A lelkigyakorlat előkészítő hetekkel kezdődik, ami Istennel való kapcsolatunk alapjait erősíti meg.
+Ez után a lelkigyakorlat 4 szakaszból áll.
+Bár minden út egészen személyes, a következő témák jellemzik a különböző időszakokat.
+Az első szakaszban Isten szeretetét befogadva észrevesszük saját hamis biztonságra törekvésünket, kicsinységünket, és elindulunk az Istenbe gyökerezettség felé.
+A második szakaszban felszabadulva Jézus követésére, mélyebb megismerésére és nagyobb szeretetére, Őt szemlélve földi életének útjain lassan saját életünk útjai is belefonódnak az Övébe.
+A harmadik szakaszban ebből a meghitt kapcsolatból élve kísérjük Jézust az ürességbe, a szenvedésbe és halálba, hogy így saját gettóinkból kilépve igazi közösségre találhassunk mind Istennel, mind az emberekkel.
+A negyedik szakaszban a Feltámadottal való találkozás kelt életre bennünk is valamit, és a bezárkózás után a tanítványokkal, immár a Lélek erejében, mi is új utakra indulhatunk.
+
+Keretek, melyek az úton tartanak:
+napi min. 1 óra Istennek adott idő, melyben az ima előkészülete, imaidő, és az imára való visszatekintés is benne van a kísérővel való 2 hetenkénti találkozás, ahol az imatapasztalatodról beszélgettek csoportos találkozás 2 hetenként, melyben rövid közösségi megosztás, és a lelkigyakorlat következő részének előkészítése fog történni.
+
 ## biblioterápiás műhely
 
 „Mert most tükör által homályosan látunk, akkor pedig színről színre; most töredékes az ismeretem, akkor pedig úgy fogok ismerni, ahogyan engem is megismert az Isten.”
