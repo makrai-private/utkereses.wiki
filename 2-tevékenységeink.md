@@ -69,6 +69,20 @@ rátalálj arra az örömre, szeretetre, szabadságra, kreativitásra, ami az Is
 
 A kihívásokra válaszolni, a küzdelmeimben megerősödni a szeretnék.  
 
+## Műhely nőknek egy új életszakasz hajnalán
+                    
+„ az élet fordulópontjain....Isten dolgozik az emberen” (Anselm Grün)
+                                                                                        
+Belső útkeresésre hívjuk azokat a nőket,
+- akik a régit, az ismerős, ( belső) biztonsági zónájukat elhagyva remélik, hogy új módon, új ritmusban, új szerepekben rejlik a tovább vezető Út.
+- akik felfedezték már életükben azt a vágyat, hogy lényük legmélye felé fordulva szabadabban, nagyobb örömmel és szeretettel élhetnének.
+- akikben már felhangzott a kérdés, hogy „mit használ az embernek, ha az egész világot megnyeri, önmagát pedig elveszíti, vagy magára nézve kárt vall?”
+- akik saját erőik végességét megtapasztalva mélyebb Isten-kapcsolatra, önelfogadásra, és emberi kapcsolatokra vágynak.
+- akik a szentignáci lelkiség eszközeire nyitottak. 
+        
+életszakaszok kihívásai -- szerepek és hozadékuk -- érzésekkel való bánásmód -- csendben való formálódás -- igazi én -- Isten-központú jelenlét
+
+
 
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
