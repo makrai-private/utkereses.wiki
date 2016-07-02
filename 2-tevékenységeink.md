@@ -30,6 +30,17 @@ Csendes benső imára hívjuk azokat a lélekben fiatalokat, akik szent Ignác i
 
 # korábbi programjaink
 
+## Szemlélődő ima-csoport (nyitott)
+
+_Aki az Isten látására akar eljutni, annak először meg kell tanulni azt magatartást, amellyel az Isten jelenlétét érzékelni lehet! A szemlélőd magatartás az egy éber figyelem. A szemlélődő egy antenna. Felveszi azt, ami feléje sugárzik. Az Isten jelenléte sugárzik az ember felé_ (Jálics Ferenc  SJ)
+
+Szeretettel várunk akár kezdőket is a szemlélődő imacsoportba, akár csak egy-egy alkalommal.
+
+Az alkalmak felépítése:
+18-18.15. bejelentkezés, impulzus
+18.15-19.15. szemlélődés (2x 25 perc )
+19.15-19.30 megosztás, zárás
+
 # ne szerepeljesen ebben a pontban, csak az aktuálisban:
 - útkeresők ünnepei
 - havi hírlevél: koordináták
