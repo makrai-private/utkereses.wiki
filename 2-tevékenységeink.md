@@ -36,7 +36,11 @@ A találkozók menete:
 
 # sport
 
-# Szemlélődő ima-csoport (nyitott)
+# Bevezetés a keresztény meditációba
+
+## jelenlegi változat
+
+Szemlélődő ima-csoport (nyitott)
 
 _Aki az Isten látására akar eljutni, annak először meg kell tanulni azt magatartást, amellyel az Isten jelenlétét érzékelni lehet! A szemlélőd magatartás az egy éber figyelem. A szemlélődő egy antenna. Felveszi azt, ami feléje sugárzik. Az Isten jelenléte sugárzik az ember felé_ (Jálics Ferenc  SJ)
 
@@ -46,6 +50,20 @@ Az alkalmak felépítése:
 18-18.15. bejelentkezés, impulzus
 18.15-19.15. szemlélődés (2x 25 perc )
 19.15-19.30 megosztás, zárás
+
+## korábbi változatok 1.
+
+Meditációs kurzus (bevezetés a szemlélődő imába)
+"Én itt ülök melletted , te pedig csaknem széttöröd a fejedet, hogy rólam gondolkozz, jártatod a szádat, hogy rólam beszélj, és falod a könyveket, hogy rólam olvass. Mikor csendesedsz el végre, hogy megérezd: itt vagyok?!" (Anthony de Mello) 
+Ezen a 10 héten át tartó sorozaton egy ősi, sokunk számára talán teljesen ismeretlen keresztény úton járunk. Ebben az imamódban nem a gondolatainkon, nem az akarásunkon, nem is az érzéseinken van a hangsúly, hanem egészen egyszerűen, Isten előtt, az ő jelenlétében időzünk.
+
+## korábbi változatok 2.
+
+Test és lélek imája (imaiskola)
+„ ... az egyik elgondolás szerint az ima olyan gyakorlat, amely beteljesülést hoz magával, és tökéletesen megengedett, hogy ezeket keressük az imában. A másik elmélet pedig azt mondja, hogy imádkozni nem annyira a fejünkkel, mint inkább szívünkkel kell... " (Anthony de Mello)
+...és valóban: minél inkább eltávolodik az ima fejtől és a gondolkodástól, annál nagyobb örömünket leljük benne, és annál több hasznot merítünk belőle ... az ima lehet olyan egyszerű, mint a be- és kilégzés.
+Ennek az imaiskolának gyakorlatai ebbe az irányba fognak esni. Úgy fogjuk keresni Istent, hogy minél átfogóbb valónkkal találjunk rá - arra az Istenre, aki mindig is velünk volt.
+
 
 # harminchetes Szent Ignác-i lelkigyakorlat
 
