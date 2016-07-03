@@ -1,9 +1,5 @@
 ide írom azokat a szövegeket, amiknek nincs meg a helyük azokban a tömör, letisztult struktúrákban, amiket Dani illetve Bence javasolt.
 
-# Útkeresők mondják
-
-
-
 # Lelkigondozó szolgálat
 
 Egyéni, párkapcsolati és családi lelkigondozás
