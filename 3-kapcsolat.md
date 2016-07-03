@@ -56,6 +56,7 @@ itt kerverednének médiamegjelenések, a programokon készült videók, képek
   * [Manréza](http://manreza.hu), Dobogókő
   * [Szív](http://www.tahisziv.hu), Tahitótfalu
 * lelkiség és kultúra: [Párbeszéd Háza](http://parbeszedhaza.hu)
-* zarándoklat Molnár Andrásra link
-* közösségi túrák Mikire és/vagy 7kalandra link
+* egykori útkereső szervezésében
+  * zarándoklat: lelekturak.hu, vandorut.hu
+  * közösségi túrák: Mikire és/vagy 7kalandra link
 * lásd Dani excel-tábláját is
