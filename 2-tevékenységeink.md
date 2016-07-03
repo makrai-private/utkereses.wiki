@@ -1,15 +1,47 @@
-# Útkeresés Éve
+# Útkeresés Éve --  közösségi lelkigyakorlatos év fiataloknak
 
-Dani struktúrája
-- rövid ismertető
-- év közben érintett témák
-- tanúságtételek
+## rövid ismertető
 
-Az Útkeresés Évében olyan fiatalokat hívunk közösségbe egy tanévre, akik a családi közeget már elhagyják, de a sajátjukat még nem alakították ki. Ennek a tíz éve működő közös munkának a célja, hogy megtapasztalják azt a mindannyiunkban jelen levő, legmélyebb vágyat, ami tartós, elfogadó, személyes kapcsolatokra irányul, és végső soron Isten felé fordít bennünket. Ebben segíti őket a Szent Ignác-i lelkiség, imádság, önismereti munka, elfogadó közösség, beszélgetés a kísérővel.
+Egy év Istennek, másoknak és magamnak. Persze minden év ilyen, de ez kicsit másképp. Mind közül ez a legnagyobb szabású programunk: tíz hónapon át közös esték, közös reggelek, lelkinapok, lelkivezetés stb. Az Útkeresés évéről a Márria Rádió adását és egy videót is ajánlunk a figyelmetekbe.
 
-A kísérés a Lelkigondozó Szolgálatban valósul meg. Itt lelkivezetői, mentálhigiénés, családterápiás, pszichológiai képzettséggel rendelkező szakembereink kísérik a fiatalokat. Támogatják őket abban, hogy megküzdjenek az élethelyzetükből fakadó döntésekkel, illetve a közös munkában megtalálják az őket mozgató belső vágyakat, célokat, melyek mentén önállóan  újratöltekezhetnek. A leggyakrabban előforduló kérdések: a hivatás és elköteleződés, párválasztás és családalapítás, munka és otthonteremtés, az önmagukra, közösségre és Istenre találás. Ezen életfeladatok vállalása kulcsfontosságú az érett felnőtt élet szempontjából. Munkánkkal úgy hisszük, nemcsak egyéneket, de jövő családjainak formálódását is segítjük.
+## közepes terjedelmű ismertető
 
-A Lelkigondozó Szolgálatban munkatársaink nagyon kedvezményes áron vállalják a segítségnyújtást, de azt tapasztaljuk, hogy sokak számára még ez a támogatott ár is magas. Talán éppen az Ön segítségével tudjuk megadni ezeknek az elköteleződésre vágyó fiataloknak azt, amire vágynak, amivel ők is megtalálják belső otthonosságukat egy új családban, a társadalomban és az Istennel való kapcsolatukban?
+„Egy ember arcán és cselekedeteiben látjuk meg Isten szeretetét, gyöngédségével és szigorával együtt. Ez felkavar és átalakít. Eddig ismeretlen mélységek nyílnak meg bennünk. Néha az a benyomásunk, hogy végre tudjuk, kik vagyunk, és miért vagyunk. Új néven szólítanak bennünket, a miénken, az igazin. Olyan ez, mint egy újjászületés, megszületés a valódi életre.” (André Louf)
+
+Közösségbe hívjuk azokat a fiatalokat, akik tanulmányaik vagy munkájuk mellett, egyéni útjukat keresve, készek belső energiáikat mozgósítani, hogy szembenézzenek életük kérdéseivel, kihívásaival és a Lélek vezetését keresve alakítsák életüket. A Szent Ignác-i lelkiség eszközeivel, önismereti, dramatikus gyakorlatokkal, szemlélődő ima-gyakorlatokkal, megosztássokkal, lelki kíséréssel, szolgálati lehetőséggel segítjük a mélyülő istenkapcsolat és az emberi kapcsolatok felé a közösség tagjait.
+
+## részletes leírás
+
+### Témáinkból
+
+mély vágyaink, istenképeink, belső késztetéseink megkülönböztetése, Enneagram, identitásunk, érzéseinkkel való bánásmód, a csend formáló ereje, Szent Ignác-i imamódok, erőszakmentes kommunikáció, kapcsolataink, sebzettségünk veszélyei és esélyei, gyász
+
+### Keretek
+
+- 8-15 fő számára
+- heti egy esti lelkiségi műhely
+- egy reggeli közös ima
+- lelki vezetés igény szerint
+- havonta lelki nap
+- heti 1-2 óra szolgálat (kerti munka, közösségi munka)
+
+###
+
+Lakóközösség: a Sas-hegy környékén (XI. ker) 1-2 ágyas szobákban
+
+A programhoz való hozzájárulás:
+
+- Program: dolgozóknak 20 000 Ft/hó, diákoknak 15 000Ft/hó
+- Szállás (lakbér+rezsi): dolgozóknak: 40 000 Ft/ hó, diákoknak: 35 000Ft/hó
+(a bentlakók szállás+program hozzájárulást fizetnek)
+Szükség esetén kedvezmény kérhető!
+
+A programokat vezeti: Bayer Mari, Guba Imre, Koncz András
+
+Jelentkezés módja: önéletrajz, lelki önéletrajz írásával (lelki fejlődésed útja, állomásai max. 1 oldal), majd személyes beszélgetés
+Jelentkezési határidő: 2016. június 1. (vagy amíg van hely)
+
+## tanúságtételek
 
 # nyitott lelki napok
 
