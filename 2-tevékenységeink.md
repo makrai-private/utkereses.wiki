@@ -1,4 +1,6 @@
-# Útkeresés Éve --  közösségi lelkigyakorlatos év fiataloknak
+# Útkeresés Éve 
+
+közösségi lelkigyakorlatos év fiataloknak
 
 ## rövid ismertető
 
