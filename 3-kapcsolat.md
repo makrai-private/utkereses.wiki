@@ -32,6 +32,8 @@ _Némelyik mag pedig a jó földbe esett, és amikor felnövekedett, százszoros
 
 A többi 99-et Más adja, az 1% sokat számít!
 
+# pénzügyi beszámolók
+
 # galéria 
 
 itt kerverednének médiamegjelenések, a programokon készült videók, képek
