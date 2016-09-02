@@ -3,8 +3,10 @@
 * Bayer Róbertné Mari utkereseshaza@gmail.com
 * [facebook](https://www.facebook.com/Útkeresés-Háza-493777643971848/?fref=nf)
 * hírlevelek és levlisták
-  * hírlevél a lelkiségi programjainkról: feliratkozás az utkereseshaza@googlegroups.com listára
-  * nyitott levelezőlista: feliratkozás az utkeresztezodes@googlegroups.com listára
+  * Az [Útkeresés Háza](https://groups.google.com/forum/#!forum/utkereseshaza/join) listán hirdetjük meg a nyitott lelkiségi programjainkat. Nyitott hírlevél, tehát bárki feljelentkezhet, de írni ti nem tudtok rá. Havi 2--3 levél.
+  * Az egykori útkeresőknek exkluzív programokat is hirdetünk, erre szolgál a
+[Benső Útitársak](https://groups.google.com/forum/#!forum/benso-utitarsak/join) lista, ugyancsak hírlevél kb. heti egy levéllel.
+  * Végül van egy teljesen nyitott listánk, ahol megoszthatunk programajánlókat, segítséget kérhetünk egymástól, ez az [Útkereszteződés](https://groups.google.com/forum/#!forum/utkeresztezodes/join), heti 2 levéllel.
 
 # támogatás
 
